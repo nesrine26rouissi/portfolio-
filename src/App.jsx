@@ -155,7 +155,7 @@ function Hero() {
         <span className="orb o1" /><span className="orb o2" />
         <span className="spark s1">✦</span><span className="spark s2">✦</span><span className="spark s3">✦</span>
         <img src="/images/profile.png" alt="Portrait of Nesrine Rouissi" />
-        <figcaption><span>Next</span> ESEO Angers · Exchange semester 09/2026</figcaption>
+        <figcaption><span>Now</span> ESEO Angers · Exchange semester until 02/2027</figcaption>
       </figure>
     </header>
   );
@@ -268,7 +268,7 @@ function Education() {
         <ol className="timeline">
           {education.map((e, k) => (
             <Reveal as="li" delay={k * 120} key={e.school} className={e.now ? "now" : ""}>
-              <time>{e.y}{e.now && <em> · upcoming</em>}</time>
+              <time>{e.y}{e.now && <em> · current</em>}</time>
               <h3>{e.school}</h3>
               <p>{e.deg}</p>
             </Reveal>
