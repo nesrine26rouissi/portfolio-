@@ -17,7 +17,7 @@ export const profile = {
 
 export const facts = [
   { n: "4", label: "Internships" },
-  { n: "9", label: "Projects" },
+  { n: "10", label: "Projects" },
   { n: "1st", label: "Hackathon prize" },
   { n: "3", label: "Languages" },
 ];
@@ -75,22 +75,23 @@ export const experience = [
 
 export const projects = [
   { title: "BailClair", sub: "Multi-agent lease analyzer", cat: "AI", d: "Detects illegal and abusive clauses in student housing leases. An n8n workflow orchestrates a master agent, legal agents with RAG on Qdrant (331 passages, Gemini embeddings) and a writer agent; it reads PDFs and photos of each page. Retrieval evaluated on 30 questions across three chunking strategies: Hit@3 0.97, MRR 0.84.", size: "wide" },
-  { title: "Sentinel", sub: "Multi-agent MLOps platform · Team project", cat: "AI", d: "Monitoring of a churn model with predictive alerting: gradient boosting, GRU and LSTM models anticipate degradation (PR-AUC 0.89, about 1.8 windows ahead of reactive monitoring). Alerts feed a LangChain investigation agent, an orchestrator and a correction agent with human review, in a React and FastAPI platform.", href: "https://github.com/Dragon1253/Pipeline_MLOPS" },
-  { title: "ALIA", sub: "AI avatar for medical & pharmaceutical excellence", cat: "AI", d: "Intelligent conversational assistant improving medical representatives' training and their interactions with healthcare professionals.", size: "wide" },
+  { title: "Sentinel", sub: "Multi-agent MLOps platform", cat: "AI", d: "Monitoring of a churn model with predictive alerting: gradient boosting, GRU and LSTM models anticipate degradation (PR-AUC 0.89, about 1.8 windows ahead of reactive monitoring). Alerts feed a LangChain investigation agent, an orchestrator and a correction agent with human review, in a React and FastAPI platform.", href: "https://github.com/Dragon1253/Pipeline_MLOPS" },
+  { title: "AI-Generated Image Detection", sub: "Generalization & robustness", cat: "AI", d: "Real vs. generated image detector that generalizes to generators it has never seen: trained on Stable Diffusion 1.5 only and tested on 6 unknown generators (ADM, BigGAN, GLIDE, Midjourney, VQDM, Wukong). Frozen DINOv2 + logistic regression reached a mean AUC of 0.77 and stayed robust to JPEG compression (0.74 at quality 50). Includes a data bias audit and an interactive Gradio demo with attention maps.", size: "wide" },
   { title: "TB-Detect", sub: "Tuberculosis screening on chest X-rays", cat: "AI", d: "Deep Learning system for automatic tuberculosis detection on chest X-rays, designed for rapid screening in resource-limited environments.", href: `${GH}/tb-xray-screening` },
+  { title: "ALIA", sub: "AI avatar for medical & pharmaceutical excellence", cat: "AI", d: "Intelligent conversational assistant improving medical representatives' training and their interactions with healthcare professionals.", size: "wide" },
   { title: "Breast Cancer Detection", sub: "CRISP-DM predictive model", cat: "AI", d: "Predictive model following the CRISP-DM methodology, comparison of several algorithms and deployment of a classifier through a simple interface.", href: `${GH}/breast-cancer-screening` },
   { title: "Overfitted — AI Mode", sub: "Intelligent e-commerce platform", cat: "AI", d: "Combines computer vision, NLP, and generative AI for personalized recommendations, virtual try-on, and content generation.", size: "wide" },
-  { title: "Hospital Dashboards", sub: "Power BI for hospital management", cat: "BI", d: "Complete BI solution: snowflake modeling, ETL processes and interactive dashboards tracking KPIs — patient satisfaction, occupancy rate, cost per service." },
   { title: "Alzheimer's Disease", sub: "MLOps pipeline", cat: "AI", d: "Contributed to a group MLOps pipeline for Alzheimer's disease classification: experiment tracking and model logging with MLflow, a prediction API built with FastAPI, and local containerization with Docker to test deployment." },
-  { title: "HACK EL MAKEN", sub: "1st prize · Hackathon", cat: "Web", d: "Online booking platform for MAKAN site activities (calligraphy, coworking, design lab…).", badge: "1st prize" },
+  { title: "Hospital Dashboards", sub: "Power BI for hospital management", cat: "BI", d: "Complete BI solution: snowflake modeling, ETL processes and interactive dashboards tracking KPIs — patient satisfaction, occupancy rate, cost per service." },
+  { title: "HACK EL MAKEN", sub: "1st prize · Hackathon", cat: "Web", d: "Online booking platform for MAKAN site activities (calligraphy, coworking, design lab…).", badge: "1st prize", size: "wide" },
 ];
 
 export const skills = [
-  { g: "AI & Machine Learning", items: ["Machine Learning", "Deep Learning (TensorFlow/Keras)", "PyTorch", "Multi-agent systems (n8n)", "Qdrant", "NLP", "Generative AI", "LLM", "RAG", "OCR", "Computer vision", "Diffusion models", "Prompt engineering", "Scikit-learn", "XGBoost", "CRISP-DM", "Statistical analysis"] },
+  { g: "AI & Machine Learning", items: ["Machine Learning", "Deep Learning (TensorFlow/Keras)", "PyTorch", "Multi-agent systems (n8n)", "Qdrant", "NLP", "Generative AI", "LLM", "RAG", "OCR", "Computer vision", "Diffusion models", "Hugging Face Transformers", "Prompt engineering", "Scikit-learn", "XGBoost", "CRISP-DM", "Statistical analysis"] },
   { g: "Programming", items: ["Python (pandas, NumPy)", "R", "SQL", "C++", "JavaScript", "PHP", "HTML/CSS"] },
   { g: "Data & BI", items: ["Power BI", "DAX", "Power Query", "ETL (SSIS)", "Dimensional modeling"] },
   { g: "Databases", items: ["PostgreSQL", "SQL Server", "Oracle", "MySQL", "MongoDB"] },
-  { g: "MLOps & tools", items: ["Git", "Docker", "MLflow", "FastAPI", "AWS", "Claude/MCP", "Node.js", "Symfony", "JavaFX", "FlutterFlow"] },
+  { g: "MLOps & tools", items: ["Git", "Docker", "MLflow", "FastAPI", "Gradio", "AWS", "Claude/MCP", "Node.js", "Symfony", "JavaFX", "FlutterFlow"] },
 ];
 
 export const education = [
